@@ -1,0 +1,409 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: 1px solid red;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background-color: #F2F0EB;
+}
+nav{
+    width: 100%;
+    min-height: 80px;
+    display: flex;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.406);
+    box-shadow: 0.5px 0.5px 10px 1px rgba(0, 0, 0, 0.574);
+}
+.logo{
+    width: 15%;
+    min-height: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: end;
+}
+.nav-list{
+    width: 45%;
+    min-height: inherit;
+}
+.input-nav{
+    width: 40%;
+    min-height: inherit;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 30px;
+}
+.nav-list ul{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    min-height:inherit ;
+    font-size: 20px;
+    list-style: none;
+}
+.input-box{
+    width: 300px;
+    padding: 10px;
+    border-radius: 80px;
+    background-color: #fff;
+    display: flex;
+    gap: 10px;
+    border: 0.5px solid gray;
+}
+.input-box input{
+    outline: none;
+    border: none;
+    width: 100%;
+    background-color: transparent;
+}
+.input-nav .user-icon{
+    font-size: 40px;
+}
+.sec-1{
+    width: 100%;
+    min-height: 80px;
+    background-color: #1E3932;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 80px;
+}
+.sec-1 .header{
+    width: 300px;
+    min-height: inherit;
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    gap: 5px;
+    flex-direction: column;
+    color: white;
+}
+.sec-1 .header h2{
+    font-weight: 400;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.sec-1 .header p{
+    font-size: 14px;
+}
+.sec-1 .header p span{
+    color: yellow;
+}
+.sec-1 button{
+    padding-inline: 15px;
+    padding-block: 8px;
+    border: none;
+    border-radius: 80px;
+}
+.sec-2{
+    width: 100%;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.sec-2 .header-img{
+    width: 80%;
+    background-position: center;
+    background-size: cover;
+    height: 250px;
+    position: relative;
+    background-image: url("./imgi_27_in_app_banner_bg_web_1_bc7a0bd603.png");
+}
+.sec-2 .icon-1{
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 80px;
+    top: 90px;
+    left: -20px;
+    border: 1px solid rgba(0, 0, 0, 0.541);
+    position: absolute;
+}
+.sec-2 .icon-2{
+    padding: 10px;
+    background-color: #fff;
+    border-radius: 80px;
+    top: 90px;
+    right: -20px;
+    border: 1px solid rgba(0, 0, 0, 0.541);
+    position: absolute;
+}
+.sec-2 .left-icon{
+    
+    font-size: 25px;
+}
+.sec-2 .right-icon{
+    
+    font-size: 25px;
+}
+.main-div{
+    width: 100%;
+    display: flex;
+    height: inherit;
+}
+.header-img .main-div .left-sec{
+    width: 70%;
+    height: inherit;
+    display: flex;
+    flex-direction: column;
+    color: white;
+    padding: 70px;
+    gap: 20px;
+}
+
+
+.header-img .main-div .right-sec{
+    width: 30%;
+    height: inherit;
+    position: relative;
+}
+.header-img .main-div .right-sec button{
+    padding-inline: 40px;
+    padding-block: 10px;
+    background-color: #fff;
+    border-radius: 10px;
+    font-weight: 700;
+    position: absolute;
+    right: 40px;
+    bottom: 40px;
+}
+.sec-3{
+    width: 100%;
+    min-height: 200px;
+    padding-inline: 60px;
+}
+.images-con{
+    width: 100%;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.image-a{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+.image-a img{
+    width: 100px;
+    border-radius: 80px;
+}
+.image-a p{
+    font-weight: 800;
+}
+.sec-4{
+    width: 100%;
+    min-height: 300px;
+    padding-inline: 80px;
+}
+.sec-4 h2{
+    margin-top: 30px;
+    font-family: SoDoSans_Semibold, Helvetica, sans-serif;
+font-size: 16px;
+font-weight: 600;
+line-height: 24px;
+color: rgb(0, 117, 74);
+display: inline-block;
+border-bottom: 0.5px solid rgba(0, 0, 0, 0.523);
+}
+.sec-4 .sec-4-boxes{
+    width: 100%;
+    min-height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    position: relative;
+}
+.sec-4 .sec-4-box{
+    width: 345px;
+    height: 160px;
+    background-color: white;
+    border-radius:10px ;
+    box-shadow: 0.5px 0.5px 10px 5px rgba(20, 18, 106, 0.333);
+    display: flex;
+    border: 1px solid black;
+}
+.sec-4 .sec-4-boxes .sec-4-icon-1{
+    position: absolute;
+    top: 130px;
+    left: 0px;
+    padding: 10px;
+    border-radius: 80px;
+    background-color: #fff;
+}
+.sec-4 .sec-4-boxes .sec-4-icon-2{
+    position: absolute;
+    top: 130px;
+    right: 0px;
+    padding: 10px;
+    border-radius: 80px;
+    background-color: #fff;
+}
+.sec-4-box .sec-4-box-left{
+    width: 30%;
+    height: inherit;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    padding: 10px;
+}
+.sec-4-box img{
+    width: 80px;
+    border-radius: 100px;
+}
+.sec-4 .sec-4-boxes .sec-4-box .sec-4-box-right{
+    width: 70%;
+    height: inherit;
+    padding-block: 30px;
+    position: relative;
+
+}
+.sec-4-box .a1{
+    width: 15px;
+    height: 15px;
+    border: 1px solid black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 2px;
+}
+.sec-4-box .a2{
+    width: 8px;
+    height: 8px;
+    border-radius: 100px;
+    background-color: green;
+}
+.sec-4-box .sec-4-btn{
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    font-size: 26px;
+    background-color: transparent;
+    border: none;
+    
+}
+.sec-4-box .sec-4-box-right h3{
+    margin-top: 10px;
+    font-size: 16px;
+    font-weight: 600;
+}
+.sec-5{
+    min-height: 500px;
+    width: 100%;
+    padding-top: 40px;
+    padding-inline: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 100px;
+}
+.sec-5-header{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.sec-5-header button{
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+.sec-5 .sec-5-bg-img{
+    width: 100%;
+    height: 300px;
+    border-radius: 10px;
+    margin-top: 30px;
+    background-position: center;
+    position: relative;
+    background-size: cover;
+    background-image:url("./imgi_21_ICW_Live_Event_Day5_41f11ca3d2.jpg") ;
+}
+.sec-5 .sec-5-bg-img .sec-5-first-btn{
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    padding-inline: 20px;
+    padding-block: 5px;
+    border-radius: 5px;
+    background-color: #fff;
+}
+.sec-5 .sec-5-content{
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    align-items: start;
+    color: white;
+    gap: 20px;
+    flex-direction: column;
+    justify-content: center;
+}
+.sec-5 .sec-5-content button{
+padding-inline: 30px;
+padding-block: 10px ;
+background-color: #fff;
+border-radius: 80px;
+margin-top: 20px;
+}
+.sec-5 .sec-5-bottom-p{
+    padding-inline:300px ;
+    text-align: center;
+    margin-top: 30px;
+}
+footer{
+width: 100%;
+height: 400px;
+padding: 80px;
+ background-color: #0E382C;
+}
+.footer-div{
+        width: 100%;
+    display: flex;
+    gap: 100px;
+    align-items: start;
+    
+}
+footer ul{
+    list-style: none;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+footer ul li{
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.865);
+}
+.footer-icons-1{
+    color: white;
+    font-size: 24px;
+    margin-top: 20px;
+    display: flex;
+    align-content: center;
+    gap: 20px;
+}
+.footer-div-2-left h1{
+    color: white;
+    margin-top: 40px;
+}
+.footer-div-2-left{
+    width: 280px;
+}
+.footer-div-2-right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 30px;
+    margin-left: 20px;
+}
+.footer-div-2{
+    display: flex;
+}
